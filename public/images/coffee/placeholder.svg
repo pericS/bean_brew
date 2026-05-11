@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Placeholder coffee bag">
+  <rect width="400" height="500" fill="#EFE6D2"/>
+  <rect x="80" y="110" width="240" height="320" rx="14" fill="#8B5E3C"/>
+  <rect x="80" y="110" width="240" height="60" rx="14" fill="#6F4830"/>
+  <text x="200" y="290" font-family="Georgia, serif" font-size="24" fill="#F6F0E4" text-anchor="middle">Bean &amp; Brew</text>
+  <text x="200" y="320" font-family="Georgia, serif" font-size="12" fill="#F6F0E4" text-anchor="middle" opacity="0.8">small-batch · single origin</text>
+</svg>

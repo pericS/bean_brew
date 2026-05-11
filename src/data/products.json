@@ -1,0 +1,98 @@
+[
+  {
+    "id": "yirgacheffe-geleta",
+    "slug": "yirgacheffe-geleta",
+    "name": "Yirgacheffe Geleta",
+    "shortBlurb": "Bright, floral, washed Ethiopia from the Geleta cooperative.",
+    "description": "Sourced from the Geleta washing station in the Yirgacheffe region, this is a textbook example of why Ethiopia is the spiritual home of coffee. Floral on the nose, juicy on the palate, finishing clean and tea-like. We roast it light to keep the blueberry and jasmine notes singing.",
+    "origin": "Yirgacheffe, Ethiopia",
+    "roastLevel": "LIGHT",
+    "tastingNotes": ["blueberry", "jasmine", "honey"],
+    "imagePath": "/images/coffee/yirgacheffe-geleta.jpg",
+    "featured": true,
+    "variants": [
+      { "id": "YRG-12", "sku": "YRG-12", "weightOz": 12, "priceCents": 2200 },
+      { "id": "YRG-32", "sku": "YRG-32", "weightOz": 32, "priceCents": 5400 }
+    ]
+  },
+  {
+    "id": "huila-reserve",
+    "slug": "huila-reserve",
+    "name": "Huila Reserve",
+    "shortBlurb": "Classic Colombian — chocolatey, balanced, endlessly drinkable.",
+    "description": "A small-lot Caturra grown at altitude in the Huila department. Washed and sun-dried for clarity. Pulls a phenomenal espresso and makes the kind of pour-over you can drink three of in one sitting without thinking about it.",
+    "origin": "Huila, Colombia",
+    "roastLevel": "MEDIUM",
+    "tastingNotes": ["milk chocolate", "caramel", "orange peel"],
+    "imagePath": "/images/coffee/huila-reserve.jpg",
+    "featured": true,
+    "variants": [
+      { "id": "HUI-12", "sku": "HUI-12", "weightOz": 12, "priceCents": 2000 },
+      { "id": "HUI-32", "sku": "HUI-32", "weightOz": 32, "priceCents": 4900 }
+    ]
+  },
+  {
+    "id": "nyeri-aa",
+    "slug": "nyeri-aa",
+    "name": "Nyeri AA",
+    "shortBlurb": "Wine-bright Kenyan with a long, syrupy finish.",
+    "description": "Top-grade AA beans from the Nyeri region of Kenya, processed at the Tegu factory. Expect aggressive acidity in the best possible way: black currant up front, grapefruit through the middle, brown sugar staying with you long after the cup is empty.",
+    "origin": "Nyeri, Kenya",
+    "roastLevel": "MEDIUM",
+    "tastingNotes": ["black currant", "grapefruit", "brown sugar"],
+    "imagePath": "/images/coffee/nyeri-aa.jpg",
+    "featured": true,
+    "variants": [
+      { "id": "NYE-12", "sku": "NYE-12", "weightOz": 12, "priceCents": 2400 },
+      { "id": "NYE-32", "sku": "NYE-32", "weightOz": 32, "priceCents": 5800 }
+    ]
+  },
+  {
+    "id": "lintong-highlands",
+    "slug": "lintong-highlands",
+    "name": "Lintong Highlands",
+    "shortBlurb": "Low-acid, full-bodied Sumatra for slow mornings.",
+    "description": "Wet-hulled in the traditional Sumatran style, this Lintong has the unmistakable earthy depth that defines the region. We roast it dark to lean into the cedar and cocoa, with a dark-molasses sweetness that holds up beautifully to milk.",
+    "origin": "Lintong, Sumatra",
+    "roastLevel": "DARK",
+    "tastingNotes": ["cedar", "cocoa", "dark molasses"],
+    "imagePath": "/images/coffee/lintong-highlands.jpg",
+    "featured": false,
+    "variants": [
+      { "id": "LIN-12", "sku": "LIN-12", "weightOz": 12, "priceCents": 2100 },
+      { "id": "LIN-32", "sku": "LIN-32", "weightOz": 32, "priceCents": 5100 }
+    ]
+  },
+  {
+    "id": "cerrado-reserve",
+    "slug": "cerrado-reserve",
+    "name": "Cerrado Reserve",
+    "shortBlurb": "Nutty, chocolatey Brazil — our espresso of choice.",
+    "description": "From the Cerrado plateau in Minas Gerais, naturally processed for a syrupy, full-bodied cup. Hazelnut and dark chocolate dominate, with a baker's-spice finish. Pulls perfectly under nine bars; equally at home in a French press.",
+    "origin": "Cerrado, Brazil",
+    "roastLevel": "MEDIUM_DARK",
+    "tastingNotes": ["hazelnut", "dark chocolate", "baker's spice"],
+    "imagePath": "/images/coffee/cerrado-reserve.jpg",
+    "featured": false,
+    "variants": [
+      { "id": "CER-12", "sku": "CER-12", "weightOz": 12, "priceCents": 1900 },
+      { "id": "CER-32", "sku": "CER-32", "weightOz": 32, "priceCents": 4600 }
+    ]
+  },
+  {
+    "id": "antigua-don-bosco",
+    "slug": "antigua-don-bosco",
+    "name": "Antigua Don Bosco",
+    "shortBlurb": "Crisp, balanced Antigua with classic Guatemalan structure.",
+    "description": "From the volcanic soils of Antigua, Don Bosco is the kind of coffee that wins consistency awards quietly. Crisp red apple, toasted almond, and a long cocoa finish. Equally suited to filter and espresso.",
+    "origin": "Antigua, Guatemala",
+    "roastLevel": "MEDIUM",
+    "tastingNotes": ["red apple", "almond", "cocoa"],
+    "imagePath": "/images/coffee/antigua-don-bosco.jpg",
+    "featured": false,
+    "variants": [
+      { "id": "ANT-12", "sku": "ANT-12", "weightOz": 12, "priceCents": 2200 },
+      { "id": "ANT-32", "sku": "ANT-32", "weightOz": 32, "priceCents": 5300 }
+    ]
+  }
+]
